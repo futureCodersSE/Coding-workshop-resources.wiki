@@ -14,10 +14,13 @@ To complete this project you will need to have Greenfoot installed on your compu
 You might also be asked to allow it through the firewall and you will need to allow access.  
 
 # Familiarise yourself with Greenfoot and the Wombats scenario.
-Work through the tutorial the try this:  
-* Can you make the wombat turn right instead of left?
+Work through the tutorial then try this:  
 * Add four wombats and ten leaves on the right hand side as shown below:  
 ![WombatsGame1](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/WombatsGame1.PNG)  
+You might end up with less wombats after the leaves have been eaten - this is because one wombat has caught up with another and is on top of it.  
+
+#  Can you decipher some code?  
+ 
 
 
 
