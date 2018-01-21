@@ -7,5 +7,6 @@ To complete this project you will need to have Greenfoot installed on your compu
 * You will be asked to download the Wombats scenario.  A _scenario_ is a Greenfoot program and you will download the folder containing all the files you need to make this program.
 * Make a folder to store your scenarios in.  Make sure this is somewhere you can find it.  Your Documents folder might be a good place.
 ![Scenarios Folder](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/Scenarios+Folder.PNG)
-* Move the Wombats scenario to your Scenarios Folder.
-![Wombats.gFar](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/WombatsScenario.PNG)
+* Move the Wombats scenario to your Scenarios Folder and open it.  
+![Wombats.gFar](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/WombatsScenario.PNG)  
+(you might see a message saying that the versions do not match and you need to update the code.  Click 'Yes, update my code'.  ![UpdateCode](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/UpdateVersion.PNG)
