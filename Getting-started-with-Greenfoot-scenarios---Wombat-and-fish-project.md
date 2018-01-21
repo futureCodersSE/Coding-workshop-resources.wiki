@@ -1,4 +1,4 @@
-# Sharks and fishes project
+# Wombat and fish project
 
 To complete this project you will need to have Greenfoot installed on your computer and you will follow the first tutorial on the Greenfoot site.
 
@@ -79,7 +79,7 @@ Try it out.
 
 Can you write a new method below this one that looks very similar but is called turnRight()?  Then change the way the wombat acts so that it now turns right when it hits the edge.
 
-## Have a go at making your own game - Wombats and fishes.
+## Have a go at making your own game - Wombat and fish.
 
 ![Wombat and fishes](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/WombatFish.PNG)
 
