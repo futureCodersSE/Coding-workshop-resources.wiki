@@ -9,4 +9,6 @@ To complete this project you will need to have Greenfoot installed on your compu
 ![Scenarios Folder](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/Scenarios+Folder.PNG)
 * Move the Wombats scenario to your Scenarios Folder and open it.  
 ![Wombats.gFar](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/WombatsScenario.PNG)  
-(you might see a message saying that the versions do not match and you need to update the code.  Click 'Yes, update my code'.  ![UpdateCode](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/UpdateVersion.PNG)
+(you might see a message saying that the versions do not match and you need to update the code.  Click 'Yes, update my code'.  
+![UpdateCode](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/UpdateVersion.PNG)  
+You might also be asked to allow it through the firewall and you will need to allow access.  
