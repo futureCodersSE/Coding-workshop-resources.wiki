@@ -16,6 +16,8 @@ You might also be asked to allow it through the firewall and you will need to al
 # Familiarise yourself with Greenfoot and the Wombats scenario.
 Work through the tutorial the try this:  
 * Can you make the wombat turn right instead of left?
-* Add five wombats to the left side of the game area and ten leaves on the right hand side as shown below:
+* Add five wombats to the left side of the game area and ten leaves on the right hand side as shown below:  
+![WombatsGame1](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/WombatsGame1.PNG)  
+
 
 
