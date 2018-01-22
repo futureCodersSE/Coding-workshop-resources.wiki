@@ -14,12 +14,12 @@ To complete this project you will need to have Greenfoot installed on your compu
 You might also be asked to allow it through the firewall and you will need to allow access.  
 Once you have done this, you don't need the wombats.gfar file anymore.  You will have a folder called wombats which contains everything you need.  Delete the file **wombats.gfar**.  
 
-To open the wombats project in the future, open the project.greenfoot file in the wombats folder.  
+To open the wombats project in the future, open the **project.greenfoot** file in the wombats folder.  
 ![Scenario folder](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/scenarioFolder.PNG)
 
 # Familiarise yourself with Greenfoot and the Wombats scenario.
-Work through the tutorial then try this:  
-* Add four wombats and ten leaves on the right hand side as shown below:  
+**Work through the tutorial** then try this:  
+* Add four wombats and ten leaves as shown below. then click Run to run the game:  
 ![WombatsGame1](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/WombatsGame1.PNG)  
 You might end up with less wombats after the leaves have been eaten - this is because one wombat has caught up with another and is on top of it.  
 
@@ -36,7 +36,7 @@ _Remember - right click and then select populate() to run the populate() method.
 
 2.  Now change the way that the wombat acts.
 
-Run populate() to get some wombats and leaves on the game board.  Then click the Act button.  The wombats will move to the edge of the board then turn left.  They get stuck around the edge of the board.
+Run populate() to get some wombats and leaves on the game board.  Then click the Run button.  The wombats will move to the edge of the board then turn left.  They get stuck around the edge of the board.
 
 Let's change the code so that they turn back  (so if the wombat was going right and hits the edge it will turn round and go left.  Then when it hits the other edge it will turn round and go right.
 
