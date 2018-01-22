@@ -89,7 +89,7 @@ Can you write a new method below this one that looks very similar but is called 
 
 When the wombat hits a fish it eats it then turns right.  
 It turns right at the edges.  
-When it hits the leaf it eats it, turns right round (360 degrees) and then makes the game stop.  
+When it hits the leaf it eats it, and then makes the game stop.  
 Hint: _only Greenfoot can stop the game (not an actor or a world) - look in the Help - Greenfoot Class Documentation in the Greenfoot class for the instruction to stop the game_.
 
 **TRY IT OUT**  
@@ -114,4 +114,5 @@ Hint: _you can use a loop to add a line of actors.  This code will produce the p
         }          
 
 ![With first set of ants added](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/AntsAdded.PNG)
-#  If you have done all this (and the wombat clears all objects on the page before it stops) WELL DONE!
+#  If you have done all this (and the wombat clears all objects on the page before it stops) WELL DONE!  
+You can see a working version here:  [wombats](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/wombats.jar)
