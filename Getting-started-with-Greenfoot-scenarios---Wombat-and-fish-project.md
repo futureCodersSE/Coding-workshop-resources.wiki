@@ -115,4 +115,4 @@ Hint: _you can use a loop to add a line of actors.  This code will produce the p
 
 ![With first set of ants added](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/AntsAdded.PNG)
 #  If you have done all this (and the wombat clears all objects on the page before it stops) WELL DONE!  
-You can see a working version here:  [wombats](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/wombats.jar)
+You can download a working version here:  [wombats](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/wombats.jar)
