@@ -12,6 +12,10 @@ To complete this project you will need to have Greenfoot installed on your compu
 (you might see a message saying that the versions do not match and you need to update the code.  Click 'Yes, update my code'.  
 ![UpdateCode](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/UpdateVersion.PNG)  
 You might also be asked to allow it through the firewall and you will need to allow access.  
+Once you have done this, you don't need the wombats.gfar file anymore.  You will have a folder called wombats which contains everything you need.  Delete the file **wombats.gfar**.  
+
+To open the wombats project in the future, open the project.greenfoot file in the wombats folder.  
+![Scenario folder](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/scenarioFolder.PNG)
 
 # Familiarise yourself with Greenfoot and the Wombats scenario.
 Work through the tutorial then try this:  
