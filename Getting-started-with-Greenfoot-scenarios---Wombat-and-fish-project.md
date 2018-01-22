@@ -87,10 +87,15 @@ Can you write a new method below this one that looks very similar but is called 
 
 ![Wombat and fishes](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/WombatFish.PNG)
 
-When the wombat hits a fish it eats it then turns right.  It turns right at the edges.  When it hits the leaf it eats it, turns right round (360 degrees) and then makes the game stop.  
+When the wombat hits a fish it eats it then turns right.  
+It turns right at the edges.  
+When it hits the leaf it eats it, turns right round (360 degrees) and then makes the game stop.  
 Hint: _only Greenfoot can stop the game (not an actor or a world) - look in the Help - Greenfoot Class Documentation in the Greenfoot class for the instruction to stop the game_.
 
-Add another character (an ant) and add a trail of ants to be eaten on the way to the fishes.
+**TRY IT OUT**  
+  
+**THEN**
+Add another Actor (an ant) and add a trail of ants to be eaten on the way to the fishes.
 Hint: _you can use a loop to add a line of actors.  This code will produce the picture below it.  
   
         int x;  
