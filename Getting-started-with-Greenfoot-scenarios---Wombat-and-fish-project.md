@@ -23,9 +23,27 @@ To open the wombats project in the future, open the **project.greenfoot** file i
 ![WombatsGame1](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/WombatsGame1.PNG)  
 You might end up with less wombats after the leaves have been eaten - this is because one wombat has caught up with another and is on top of it.  
 
+#  Populate the world when it is reset  
+
+When you click on the Reset button, the world remakes itself.  This code sets up the WombatWorld from scratch:
+
+    /**  
+     * Create a new world with 8x8 cells and  
+     * with a cell size of 60x60 pixels  
+     */  
+    public WombatWorld()   
+    {  
+        super(8, 8, 60);          _this makes a new grid with 8 rows and 8 columns_  
+        setBackground("cell.jpg");     _this sets the background to the orangey colour_  
+    }  
+
+**Can you add and extra line after the setBackground line that will populate the world _(the command to do this is populate()_**
+
+Now when you click Reset, the world will be set up with the right number of cells, the right background and a set of two wombats and six leaves in the positions defined in the populate() method (look at the code to try to get an idea of how this is done).
+
 #  Can you decipher some code?  
 
-1.  In the tutorial you learnt how to run the populate() method to add a set of characters to the world.  
+1.  In the tutorial you learnt how to run the populate() method to add a set of characters to the world.  You have now learnt how to run this method when the game starts and resets.
  
 ![World Code](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/WorldCode.PNG)  
 
@@ -55,7 +73,7 @@ Have a look at the code in the wombat.  The Act() method describes how the womba
         }  
     }  
 
-Can you change the code so that the wombat turns left twice?
+**Can you change the code so that the wombat turns left twice?**
 Try it out.
 
 3.  Have a look at the code that turns the wombat left (it is called turnLeft())
@@ -81,7 +99,7 @@ Try it out.
         }  
     }  
   
-Can you write a new method below this one that looks very similar but is called turnRight()?  Then change the way the wombat acts so that it now turns right when it hits the edge.
+**Can you write a new method below this one that looks very similar but is called turnRight()?  Then change the way the wombat acts so that it now turns right when it hits the edge.**
 
 ## Have a go at making your own game - Wombat and fish.
 
