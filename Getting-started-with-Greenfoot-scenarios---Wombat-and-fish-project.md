@@ -26,7 +26,7 @@ You might end up with less wombats after the leaves have been eaten - this is be
 ![World Code](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/WorldCode.PNG)  
 
 Can you change the code in populate() so that when you run it, you will see this:
-![New World Code](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/NewWorldCode.PNG)
+![New populate](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/WombatsGame1.PNG)
 
 _Remember - right click and then select populate() to run the populate() method._
 
@@ -56,35 +56,53 @@ Try it out.
 
 3.  Have a look at the code that turns the wombat left (it is called turnLeft())
 
- /**
-     * Turns towards the left.
-     */
-    public void turnLeft()
-    {
-        switch(direction) {
-            case SOUTH :
-                setDirection(EAST);
-                break;
-            case EAST :
-                setDirection(NORTH);
-                break;
-            case NORTH :
-                setDirection(WEST);
-                break;
-            case WEST :
-                setDirection(SOUTH);
-                break;
-        }
-    }
-
+ /**  
+     * Turns towards the left.  
+     */  
+    public void turnLeft()  
+    {  
+        switch(direction) {  
+            case SOUTH :  
+                setDirection(EAST);  
+                break;  
+            case EAST :  
+                setDirection(NORTH);  
+                break;  
+            case NORTH :  
+                setDirection(WEST);  
+                break;  
+            case WEST :  
+                setDirection(SOUTH);  
+                break;  
+        }  
+    }  
+  
 Can you write a new method below this one that looks very similar but is called turnRight()?  Then change the way the wombat acts so that it now turns right when it hits the edge.
 
 ## Have a go at making your own game - Wombat and fish.
 
 ![Wombat and fishes](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/WombatFish.PNG)
 
-When the wombat hits a fish it eats it then turns right.  It turns right at the edges.  When it hits the leaf it eats it, turns right round (360 degrees) and then makes the game stop (this is the instruction to stop the game - Greenfoot.stop())
+When the wombat hits a fish it eats it then turns right.  It turns right at the edges.  When it hits the leaf it eats it, turns right round (360 degrees) and then makes the game stop.  
+Hint: _only Greenfoot can stop the game (not an actor or a world) - look in the Help - Greenfoot Class Documentation in the Greenfoot class for the instruction to stop the game_.
 
 Add another character (an ant) and add a trail of ants to be eaten on the way to the fishes.
+Hint: _you can use a loop to add a line of actors.  This code will produce the picture below it.  
+  
+        int x;  
+        int y;  
+        for(x=2; x<=5; x++){     //add a line of ants from wombat to first fish  
+            addObject(new Ant(), x, 2);  
+        }  
+        for(y=3; y<=7;y++){     //add a line of ants from first fish to second fish  
+            addObject(new Ant(), 6, y);  
+        }  
+        for(x=3; x<=5;x++){     //add a line of ants along the bottom edge to third fish  
+            addObject(new Ant(), x, 7);  
+        }      
+        for(x=0; x<=1;x++){     //add a line of ants along the bottom edge from third fish to left corner  
+            addObject(new Ant(), x, 7);  
+        }          
 
+![With first set of ants added](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/AntsAdded.PNG)
 #  If you have done all this (and the wombat clears all objects on the page before it stops) WELL DONE!
