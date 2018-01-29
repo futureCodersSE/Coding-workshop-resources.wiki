@@ -7,6 +7,8 @@
 * how to stop a Greenfoot game (using Greenfoot.stop())
 * how to access the Greenfoot documentation to get help
 
+*Items in italic are not specifically used here but you should have covered them in the last project*  
+
 ## Learn how to use keys to move an actor in the world
 
 * Open the tutorial page [Tutorial 2:  Movement and key control](https://www.greenfoot.org/doc/tut-2)
