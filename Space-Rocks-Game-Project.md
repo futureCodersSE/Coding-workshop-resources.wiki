@@ -21,8 +21,14 @@ In Greenfoot, select Open... from the Scenario menu.  You might be asked to upda
 
 Work through the tutorial to the end.  Before you go to the next tutorial have a go at this project:
 
-# Road game project
+# Space rocks game project
 
-You are going to make a game that has a rocket called 'Crab' which you can control to explore space.  You can turn the Crab rocket left and right and it will float around space.  A set of space rocks are 
+You are going to make a game that has a rocket called 'Crab' which you can control to explore space.  You can turn the Crab rocket left and right and it will float around space.  A set of space rocks are dotted around in space.  When the Crab rocket hits a rock it destroys it (eats it).  The aim of the game is to remove all rocks from space.  When the last rock is removed then the game stops.  The code for this is:  
+
+ if(getWorld().numberOfObjects() == 1){  
+     Greenfoot.stop();  
+ }  
+
+
 
 
