@@ -9,3 +9,20 @@
 
 ## Learn how to use keys to move an actor in the world
 
+* Open the tutorial page [Tutorial 2:  Movement and key control](https://www.greenfoot.org/doc/tut-2)
+* You will be asked to download the Crabs scenario.  (***Reminder:** A _scenario_ is a Greenfoot program and you will download the folder containing all the files you need to make this program*).  
+* Store the modern_crab scenario in the same folder as you put the Wombats scenario. (***Reminder:** This could be in your Documents folder*).  
+![Scenarios Folder](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/Scenarios+Folder.PNG)
+* Unzip the modern_crab scenario, it will be ready to use.  
+
+In Greenfoot, select Open... from the Scenario menu.  You might be asked to update the code (as you were for the wombats scenario), click yes to update your code.
+
+### Follow the tutorial
+
+Work through the tutorial to the end.  Before you go to the next tutorial have a go at this project:
+
+# Road game project
+
+You are going to make a game that has a rocket called 'Crab' which you can control to explore space.  You can turn the Crab rocket left and right and it will float around space.  A set of space rocks are 
+
+
