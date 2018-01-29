@@ -32,6 +32,6 @@ When the Crab rocket hits a rock it destroys it (eats it).  The aim of the game 
      Greenfoot.stop();  
  }  
 
-
+Add it to the end of the act() method.
 
 
