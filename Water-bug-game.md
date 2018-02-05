@@ -2,6 +2,8 @@
 * Open a scenario  
 * Reset and run a scenario  
 * Add code to the Act() method for an actor
+* Add code to call a method in a class  
+* Write an 'if' statement  
 
 ## You are going to make this game
 
