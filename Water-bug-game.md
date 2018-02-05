@@ -5,4 +5,10 @@
 
 ## You are going to make this game
 
-[Waterbug](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/bugs.jar)
+![waterBugGame](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/waterBugGame.png)  
+
+[Download and try out the waterBug game](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/bugs.jar)  
+
+## Build the game, following the instructions
+
+[Download the template scenario]()
