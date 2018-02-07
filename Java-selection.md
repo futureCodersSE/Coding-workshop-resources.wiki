@@ -36,7 +36,8 @@ You said you are feeling Great today
 
 When you want the sequence of events to be dependent on a user's input, you can use an "if" statement.  You can add an "else" to this for an alternative next step and, to make it more flexible, you can use a sequence of "else if"s.  
 
-**Using if**  
+### Using if  
+
 Try this:  
 edit your code to replace the call to dealWithAnswer() with a call to a new method dealWithGreat() only if the answer was *Great*.  dealWithGreat() will print the message "Are you going out or staying in?".  Otherwise, it will do nothing.  
 
@@ -44,16 +45,16 @@ if(response.equals("Great"){
 dealWithGreat();  
 }    
 
-**Test 1:**
+**Test 1:**  
 How are you feeling today?  
 *Great*  
 Are you going out or staying in?  
 
-**Test 2:**  
+**Test 2:**   
 How are you feeling today?  
 *OK*  
 
-**Using if and else if**  
+### Using if and else if  
 Now add alternative route for if the user says "OK".  You will add another new method called dealWithOK().  
 
 if(response.equals("Great"){  
@@ -63,47 +64,47 @@ else if(response.equals("OK"){
 dealWithOK();  
 }  
 
-**Test 1:**  
+**Test 1:**   
 How are you feeling today?    
 *Great*   
 Are you going out or staying in?   
 
-**Test 2:**  
+**Test 2:**    
 How are you feeling today?   
 *OK*   
 Here is a multiplication question to really wake you up.  What is 3 times 4 times 5?    
 
-**Test 3:**  
+**Test 3:**    
 How are you feeling today?    
 *Not so good*   
 
 **Now your turn**  
 Add another else if to deal with if the answer is "Not so good".  Here are the tests:  
 
-**Test 1:**  
+**Test 1:**    
 How are you feeling today?  
 *Great*  
 Are you going out or staying in?  
 
-**Test 2:**
+**Test 2:**  
 How are you feeling today?  
 *OK* 
 Here is a multiplication question to really wake you up.  What is 3 times 4 times 5?  
 
-**Test 3:**
+**Test 3:**  
 How are you feeling today?  
 *Not so good*  
 I’m sorry to hear that.  Do you want to hear a joke?  
 
-**Test 4:**
+**Test 4:**  
 How are you feeling today?  
 *I'm not going to answer that*   
 
-** Using if, else if and else**  
+### Using if, else if and else  
  
 You should always have a *catch all* option so that the program knows what to do if none of the conditions have been met.  
 
-**Test 4:**
+**Test 4:**  
 How are you feeling today?  
 *I'm not going to answer that*   
 Sorry I didn't get that.  
@@ -117,68 +118,68 @@ multiplication question (response would be a number, if it is 60 then print "Fan
 
 Do you want to hear a joke? (response would be *Yes* or *No*), if *Yes* print a "Joke will be told" messsage, if *No* print “Maybe not a good time for a joke.  I really hope your day brightens up", if anything else print "Let’s leave it for now.  Hope the day gets better".  
 
-**Test 1:**
+**Test 1:**  
 How are you feeling today?  
 *Great*  
 Are you going out or staying in?  
 
-**Test 1a:**
+**Test 1a:**  
 How are you feeling today?  
 *Great*  
 Are you going out or staying in?  
 *Out*  
 OK have a great day.  Make sure you remember to take:  
 
-**Test 1b:**
+**Test 1b:**  
 How are you feeling today?  
 *Great*  
 Are you going out or staying in?  
 *In*  
 A day in, how exciting, you could: “ then will select a random suggestion from the list below  
 
-**Test 1c:**
+**Test 1c:**  
 How are you feeling today?  
 *Great*  
 Are you going out or staying in?  
 *Not sure*  
 Sorry I didn't get that.  
 
-**Test 2:**
+**Test 2:**  
 How are you feeling today?  
 *OK* 
 Here is a multiplication question to really wake you up.  What is 3 times 4 times 5?   
 *60*  
 Fantastic, have a great day  
 
-**Test 2a:**
+**Test 2a:**  
 How are you feeling today?  
 *OK*  
 Here is a multiplication question to really wake you up.  What is 3 times 4 times 5?   
 *50*  
 Not right this time.  Have a great day anyway.  Oh, and the answer was sixty  
 
-**Test 3:**
+**Test 3:**  
 How are you feeling today?  
 *Not so good*  
 I’m sorry to hear that.  Do you want to hear a joke?  
 *Yes*  
 Joke will be told  
 
-**Test 3a:**
+**Test 3a:**  
 How are you feeling today?  
 *Not so good*  
 I’m sorry to hear that.  Do you want to hear a joke?  
 *No*  
 Maybe not a good time for a joke.  I really hope your day brightens up  
 
-**Test 3b:**
+**Test 3b:**  
 How are you feeling today?  
 *Not so good*   
 I’m sorry to hear that.  Do you want to hear a joke?   
 *Go away*  
 Let’s leave it for now.  Hope the day gets better    
 
-**Test 4:**
+**Test 4:**  
 How are you feeling today?    
 *I'm not going to answer that*   
 Sorry I didn't get that  
