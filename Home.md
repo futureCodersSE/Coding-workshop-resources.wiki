@@ -6,3 +6,6 @@ Select your tutorial from the list below.
 
 ## Greenfoot
 [Getting started with Greenfoot scenarios Wombat and fish project](Getting-started-with-Greenfoot-scenarios---Wombat-and-fish-project)
+
+## Java
+[Variables, methods, selection](java-selection)  
