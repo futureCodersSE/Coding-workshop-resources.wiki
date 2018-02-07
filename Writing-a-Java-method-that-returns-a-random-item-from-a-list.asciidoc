@@ -1,0 +1,15 @@
+# Using a random number generator to return an item from a list
+
+To complete this tutorial you will need:
+* a new Java project that has a main method
+
+You will add:
+* a variable of type List which will be a list of String items
+* a random number generator which will generate a number between 1 and the number of items in the list
+* a method called private static String getRandomItem() that will return a String from the list of items.
+
+Work through this tutorial document:  
+
+[Java random selection](https://docs.google.com/document/d/1AXQUSyYmWD5eXtk_lcurPVJ7kIlxXLqk1RR1R0pus9g/edit?usp=sharing)
+
+Add this functionality to the program you created in the Selection tutorial.
