@@ -184,4 +184,6 @@ How are you feeling today?
 *I'm not going to answer that*   
 Sorry I didn't get that  
 
+### Now learn how to get a random item from a list before you start the next challenge.
 
+[Getting a random item from a list](
