@@ -110,8 +110,8 @@ How are you feeling today?
 Sorry I didn't get that.  
 
 ## Mini project
-Now edit each of the methods (dealWithGreat(), dealWithOK(), dealWithNotSoGood() to read the response to the question asked   
-e.g.  
+Now add some code after each of the calls to the methods (dealWithGreat(), dealWithOK(), dealWithNotSoGood() to read the response to the question asked.  You should aim to write some more methods (dealWithIn(), dealWithOut(), dealWithMultiplicationAnswer(), etc).  
+
 Are you going out or staying in (responses would be *out* or *in*) if *out* print "OK have a great day.  Make sure you remember to take:  ", if *in* print "“A day in, how exciting, you could: “ then will select a random suggestion from the list below"  (you will add the random ends to these later).   
   
 multiplication question (response would be a number, if it is 60 then print "Fantastic, have a great day", otherwise print "Not right this time.  Have a great day anyway.  Oh, and the answer was sixty").    
