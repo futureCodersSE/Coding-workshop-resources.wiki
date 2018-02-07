@@ -41,7 +41,7 @@ When you want the sequence of events to be dependent on a user's input, you can 
 Try this:  
 edit your code to replace the call to dealWithAnswer() with a call to a new method dealWithGreat() only if the answer was *Great*.  dealWithGreat() will print the message "Are you going out or staying in?".  Otherwise, it will do nothing.  
 
-if(response.equals("Great"){  
+if(response.equals("Great")){  
 dealWithGreat();  
 }    
 
@@ -57,10 +57,10 @@ How are you feeling today?
 ### Using if and else if  
 Now add alternative route for if the user says "OK".  You will add another new method called dealWithOK().  
 
-if(response.equals("Great"){  
+if(response.equals("Great")){  
 dealWithGreat();  
 }   
-else if(response.equals("OK"){  
+else if(response.equals("OK")){  
 dealWithOK();  
 }  
 
