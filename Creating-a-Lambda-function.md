@@ -149,5 +149,9 @@ Now let's test the skill.  Go back to the developer console and open the HelloTh
 
 Go to the Test Simulator and test your skill.  You can either type the words in or you can speak.
 
-If typing, type 
+Type, or say, "greet me with hello"  
+When Alexa asks if you are well say "Yes I am thank you". 
 
+## Have a go at adding another intent called *NotWellIntent* with a sample utterance of *No I am not so good*.  Alexa should respond with *I am sorry to hear that*.
+
+## Now try to get the first part of the LookAfterMe skill working (just edit this program).
