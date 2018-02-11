@@ -22,7 +22,7 @@ Alexa says *Hello there, are you well?*  (you will write a Java Lambda function 
 You say *Yes I am thank you*  (this is a sample utterance for the WellIntent)  
 Alexa says *That's great*  (you will add this into the Java Lambda function)  
 
-### add the intents  
+### Add intents  
 
 ![Intent Schema](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/AlexaSkills/intentSchema.PNG)  
 
