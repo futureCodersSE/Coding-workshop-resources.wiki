@@ -131,3 +131,4 @@ On the next screen, enter a description of the function, select lambda-basic-exe
 
 ![Upload lambda](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/AlexaSkills/UploadLambda2.PNG)  
 
+[Now join it all together](join-your-alexa-skill-interface-with-your-lambda)  
