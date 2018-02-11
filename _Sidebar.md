@@ -1,5 +1,5 @@
-Java  
+[Java tutorials](java)  
 
-Greenfoot  
+[Greenfoot tutorials](greenfoot)  
 
-Alexa  
+[Alexa skills tutorials](alexa) 
