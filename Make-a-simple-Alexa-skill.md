@@ -21,6 +21,8 @@ Eclipse has some plug-ins to allow you to develop and upload a Lambda function t
 You will need:  
 * An AWS account (this is different from an Amazon account used for purchasing items).  To create an account you should visit https://console.aws.amazon.com/console/home where you can create an account.  You can create an account on the Free Tier but you will need to enter credit card details.  
 * An AWS developer account (this is another different account).  To create an account you should visit https://developer.amazon.com/, sign in and create a developer account.  This can be linked to the same email address as the AWS account.  
-* Eclipse with the AWS plug in.   
+* Eclipse with the AWS plug in.  
+
+ 
 
 
