@@ -25,6 +25,10 @@ When the frog dies, the game ends.
 
 [Download the template scenario](https://github.com/futureCodersSE/Coding-workshop-resources/tree/WaterBugGame)  
 
+Change the branch to WaterBugGame (see ringed area on left) and then Download the Zip file (click on Clone or Download, then click on Download ZIP)  
+
+![Download from gitHub](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/gitHubBugsFolder.PNG) 
+
 ** When the folder has downloaded, unzip it, go into the Bugs folder and double click on the file project.greenfoot.**  
 
 ## Exercise 1 - control the WaterBug  
