@@ -34,20 +34,22 @@ WaterBug action (in the Act() function):
 
 Reference for turning:  
 
+ ![WaterBug turn right and left](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/turnRightLeft.PNG)  
 
-Test for turning:  
+Test for turning:    
 1. run the game and don't press any keys - the WaterBug should move forward and will get stuck at the right edge.  
 2. run the game and hold the left arrow key down - the WaterBug will move in an anti-clockwise circle.      
 3. run the game and press the right arrow key - the WaterBug will move in a clockwise circle.  
 4. run the game and use the right and left arrow keys to move the WaterBug.  
 
 
-## Exercise 2  - WaterBug removes a Rock
+## Exercise 2  - WaterBug stops at a Rock
 
 Amend the WaterBugs Act() function so that it ONLY moves if it isn't touching a Rock  
 
 Reference for moving only if not touching a Rock:  
 
+![Turn with arrow keys](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/touchingRock.PNG)   
 
 Test for moving only if not touching a Rock:
 1. run the game and move the WaterBug to a Rock, it will stop when it hits the Rock.  
@@ -73,6 +75,7 @@ Rock action (in the Act() function):
 
 Reference for a Rock to wait:  
 
+![Rock timer](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/timingRockRemoval.PNG)  
 
 To be able to run the code with a timer, you will need to **declare a variable called timer, above the Act() method and set it to 50**  (Hint:  *int timer = 50;*).  
 
