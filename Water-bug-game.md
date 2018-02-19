@@ -119,6 +119,7 @@ This will add the logic to the Act() method but it will not know what the line: 
 
 You will need to add a new method noMoreRocks() before the final } of your program.  
 
+![No more Rocks](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/noMoreRocks.PNG)  
 
 Test for WaterBug poisoning Frog when all Rocks removed: 
 1. run the game, move the WaterBug to the Frog, the WaterBug will disappear and the game will stop (this is to test that this part still works).   
