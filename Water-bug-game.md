@@ -92,6 +92,8 @@ The Frog will eat the WaterBug only when it is in the same space, not just touch
 
 Reference:
 
+![Frog eats WaterBug](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/FrogEatWaterBug.PNG)  
+
 Test for eating WaterBug and stopping game:  
 1. run the game, move the WaterBug to the Frog, when they collide the WaterBug will disappear and the game will stop.  
 
@@ -100,6 +102,8 @@ Test for eating WaterBug and stopping game:
 If all Rocks has been removed, then the WaterBug will poison the Frog and the game will stop.  
 
 Reference:
+
+![Remove Frog when no Rocks](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/RemoveFrogWhenNoRocks.PNG)  
 
 This will add the logic to the Act() method but it will not know what the line: if(noMoreRocks()){  means.  
 
