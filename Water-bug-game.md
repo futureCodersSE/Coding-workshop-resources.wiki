@@ -60,6 +60,7 @@ Rock action (in the Act() function):
 
 Reference for a Rock to remove itself is a WaterBug is touching it:  
 
+![Remove Rock](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/RemoveRock.PNG)  
 
 Test for Rock removing itself is a WaterBug touches it:
 1. run the game and move the WaterBug to a Rock, the Rock disappears.  
@@ -120,7 +121,7 @@ Before the Frog moves or checks that the WaterBug is in the same space as it, it
 
 Reference: 
 
-
+![Turn to WaterBug](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/TurnToWaterBug.PNG)  
 This is a new method and should be added to the bottom of your program, just above the last }.  
 You will need to add this line to the Act() method as the first thing that the Frog will do when it Acts - *turnToWaterBug();*  
 
