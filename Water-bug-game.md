@@ -42,7 +42,7 @@ Test for turning:
 4. run the game and use the right and left arrow keys to move the WaterBug.  
 
 
-'## Exercise 2  - WaterBug removes a Rock
+## Exercise 2  - WaterBug removes a Rock
 
 Amend the WaterBugs Act() function so that it ONLY moves if it isn't touching a Rock  
 
@@ -100,3 +100,45 @@ Test for eating WaterBug and stopping game:
 If all Rocks has been removed, then the WaterBug will poison the Frog and the game will stop.  
 
 Reference:
+
+This will add the logic to the Act() method but it will not know what the line: if(noMoreRocks()){  means.  
+
+You will need to add a new method noMoreRocks() before the final } of your program.  
+
+
+Test for WaterBug poisoning Frog when all Rocks removed: 
+1. run the game, move the WaterBug to the Frog, the WaterBug will disappear and the game will stop (this is to test that this part still works).   
+2. run the game, use the WaterBug to remove all the Rocks, move WaterBug to Frog, the Frog will disappear and the game will stop. 
+
+## Exercise 8 - Frog turns towards the WaterBug so that it can move towards it.
+
+Before the Frog moves or checks that the WaterBug is in the same space as it, it should turn towards the WaterBug.  
+
+Reference: 
+
+
+This is a new method and should be added to the bottom of your program, just above the last }.  
+You will need to add this line to the Act() method as the first thing that the Frog will do when it Acts - *turnToWaterBug();*  
+
+Test for Frog turning towards WaterBug before moving each time it Acts.  
+1. run the game, the Frog should immediately turn in the direction of the bug and as it moves it should keep changing direction to face the bug.  
+
+## Final testing
+
+Test that all the tests in this page still work.  
+
+1. run the game and don't press any keys - the WaterBug should move forward and will get stuck at the right edge.  
+2. run the game and hold the left arrow key down - the WaterBug will move in an anti-clockwise circle.      
+3. run the game and press the right arrow key - the WaterBug will move in a clockwise circle.  
+4. run the game and use the right and left arrow keys to move the WaterBug.  
+5. run the game and move the WaterBug to a Rock, it will stop when it hits the Rock.  
+6. run the game and move the WaterBug to another Rock, it will stop when it hits the Rock.  
+7. run the game and move the WaterBug to a Rock, the Rock disappears.  
+8. run the game and remove all Rocks.  
+9. run the game and move the WaterBug to a Rock, the Rock disappears after around a second.
+10. run the game and remove all Rocks, there is a wait before each Rock disappears.  
+11. run the game, the Frog will move slowly forward.  
+12. run the game, move the WaterBug to the Frog, when they collide the WaterBug will disappear and the game will stop.  
+13. run the game, move the WaterBug to the Frog, the WaterBug will disappear and the game will stop (this is to test that this part still works).   
+14. run the game, use the WaterBug to remove all the Rocks, move WaterBug to Frog, the Frog will disappear and the game will stop. 
+15. run the game, the Frog should immediately turn in the direction of the bug and as it moves it should keep changing direction to face the bug.  
