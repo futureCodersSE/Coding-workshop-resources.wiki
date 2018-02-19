@@ -13,17 +13,90 @@
 
 **Instructions for playing game**  
 Click Run  
-The ant will start to move forward until it gets to the edge.  
-The frog will chase the ant and will eat it if it catches it.  
-You can control the ant by using the left and right arrow keys.  
-If the ant hits a rock it will stop for a second and then the rock will disappear.  
-Once the ant has removed all the rocks it will become poisonous and when the frog catches it up, the frog will die.  
+The WaterBug will start to move forward until it gets to the edge.  
+The frog will chase the WaterBug and will eat it if it catches it.  
+You can control the WaterBug by using the left and right arrow keys.  
+If the WaterBug hits a rock it will stop for a second and then the rock will disappear.  
+Once the WaterBug has removed all the rocks it will become poisonous and when the frog catches it up, the frog will die.  
 When the frog dies, the game ends.  
-
-
-  
 
 
 ## Build the game, following the instructions
 
-[Download the template scenario]()
+[Download the template scenario]()  
+
+## Exercise 1 - control the WaterBug  
+
+WaterBug action (in the Act() function):  
+* move forward by 4
+* when the left arrow key is pressed, turn left by 3 degrees  
+* when the right arrow key is pressed, turn left by 3 degrees
+
+Reference for turning:  
+
+
+Test for turning:  
+1. run the game and don't press any keys - the WaterBug should move forward and will get stuck at the right edge.  
+2. run the game and hold the left arrow key down - the WaterBug will move in an anti-clockwise circle.      
+3. run the game and press the right arrow key - the WaterBug will move in a clockwise circle.  
+4. run the game and use the right and left arrow keys to move the WaterBug.  
+
+
+'## Exercise 2  - WaterBug removes a Rock
+
+Amend the WaterBugs Act() function so that it ONLY moves if it isn't touching a Rock  
+
+Reference for moving only if not touching a Rock:  
+
+
+Test for moving only if not touching a Rock:
+1. run the game and move the WaterBug to a Rock, it will stop when it hits the Rock.  
+2. run the game and move the WaterBug to another Rock, it will stop when it hits the Rock.  
+
+## Exercise 3 - Rock destroys itself when a WaterBug hits it  
+
+Rock action (in the Act() function):  
+* if a WaterBug is touching it, it will remove itself
+
+Reference for a Rock to remove itself is a WaterBug is touching it:  
+
+
+Test for Rock removing itself is a WaterBug touches it:
+1. run the game and move the WaterBug to a Rock, the Rock disappears.  
+2. run the game and remove all Rocks.  
+
+## Exercise 4 - Rock waits for a second before removing itself
+
+Rock action (in the Act() function):  
+* if a WaterBug is touching it, it will wait for a count of 50, then will remove itself  
+
+Reference for a Rock to wait:  
+
+
+To be able to run the code with a timer, you will need to **declare a variable called timer, above the Act() method and set it to 50**  (Hint:  *int timer = 50;*).  
+
+Test for Rock to wait for a count of 50 before removing itself:
+1. run the game and move the WaterBug to a Rock, the Rock disappears after around a second.
+2. run the game and remove all Rocks, there is a wait before each Rock disappears.  
+
+## Exercise 5 - Frog moves one space at a time
+
+Add code to the Frog Act() to get it to move 1 space each time (Hint: *move(1)*).  
+
+Test for moving:  
+1. run the game, the Frog will move slowly forward.  
+
+## Exercise 6 - Frog eats the WaterBug when it is the same space and the game stops.  
+
+The Frog will eat the WaterBug only when it is in the same space, not just touching the WaterBug.  
+
+Reference:
+
+Test for eating WaterBug and stopping game:  
+1. run the game, move the WaterBug to the Frog, when they collide the WaterBug will disappear and the game will stop.  
+
+## Exercise 7 - Frog can be poisoned by the WaterBug when all the Rocks are removed.  
+
+If all Rocks has been removed, then the WaterBug will poison the Frog and the game will stop.  
+
+Reference:
