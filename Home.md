@@ -2,10 +2,13 @@
 
 Find here a set of tutorial projects designed to help those who attend our workshops but available to anyone.  
 
-Select your topicfrom the list below.
+Select your topic from the list below.
 
 ## Greenfoot
-[Getting started with Greenfoot scenarios Wombat and fish project](Getting-started-with-Greenfoot-scenarios---Wombat-and-fish-project)
+[Greenfoot tutorial pages](greenfoot)
 
 ## Java
-[Java tutorials](java)  
+[Java tutorial pages](java)  
+
+## Alexa
+[Alexa skills tutorial pages](alexa)
