@@ -1,4 +1,4 @@
-To get a random joke from the internet:  
+## To get a random joke from the internet:  
 
 	// call API random_joke to get a json string containing set and punchline fields.  
 	private static String getRandomJoke() throws Exception {  
@@ -29,7 +29,7 @@ import java.io.InputStreamReader;
 import org.json.JSONObject;  
 
 
-### To get a random item from a list
+## To get a random item from a list
 
 	//get a random item from a list of things (items)  
 	private static String getRandomItem() {  
