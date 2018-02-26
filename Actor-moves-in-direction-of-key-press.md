@@ -4,11 +4,9 @@ Let's start by getting an actor to move only when the right arrow key is pressed
 
 We need to add an *if* statement before the instruction to move so that it will only move if a particular thing has happened.  In our case, the thing that needs to happen is that the right arrow key is pressed.  
 
-* 
        if(Greenfoot.isKeyDown("right")){  
             move(4);  
         }  
-*  
 
 Test for moving:  
 1.  Place the Actor in the world.  Click Play.  The Actor should not move.
