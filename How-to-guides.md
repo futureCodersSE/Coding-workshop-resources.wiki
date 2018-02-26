@@ -3,5 +3,7 @@ This is a set of guides to coding a particular function in Greenfoot.  If you ne
 [Getting an Actor to turn](keep-moving-and-turn-when-left-or-right-arrow-key-pressed)  
 [Get an Actor to remove another Actor](actor-removes-another-actor)  
 [Get an Actor to destroy itself after a given amount of time](actor-destroys-itself-after-timer)  
+[Get an Actor to move in the direction of the arrow keys](actor-moves-in-direction-of-key-press)   
+
 
 
