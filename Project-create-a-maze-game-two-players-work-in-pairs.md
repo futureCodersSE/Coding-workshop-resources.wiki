@@ -1,3 +1,4 @@
+# Project:  create a maze game   two players   work in pairs
 # Get into groups of 2  
 
 To start with you should work individually.  Each of you should create the following game:
