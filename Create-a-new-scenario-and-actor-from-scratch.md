@@ -15,7 +15,7 @@
 * Right click on the Actor box and select New Subclass...  
 * Select the Image Category that most closely describes the sort of Actor you are making (is it an animal, some transport, * etc)  
 * Select *Unspecified* as the Library image  
-* Give it a name (e.g. space* man)  
+* Give it a name (e.g. Spaceman)  
 * Click OK.  
 
 ![Create a new actor](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/GreenfootHow-Tos/NewActor.PNG)
