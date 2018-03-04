@@ -41,8 +41,10 @@ THEN add some code to get the red worm to destroy the green worm if it catches i
 
 ##  Gamify  
 
-Add a new actor, an apple in the middle of the game board.  The first worm to eat the apple is the winner.
+Add a new actor, an apple, in the middle of the game board.  The first worm to eat the apple is the winner.  
 
 ## Further challenge  
 
+There is an instruction in the world that can set the order in which actors act.  This could mean that one actor will destroy another actor first if they meet.  It just lists the classes in the order they should act.    
 
+This instruction is written:  getWorld().setActOrder(RedWorm.class, GreenWorm.class);  if you want the RedWorm to eat the GreenWorm.  Could you use this when a worm eats the apple to get it to set itself as the first in the list of classes to act?
