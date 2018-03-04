@@ -23,7 +23,12 @@
 5.  Add one Actor to the world  
 * Open your new world (e.g. SpaceWorld) in the editor  
 * Find the line: super(600, 400, 1);  
-* Beneath this line, add the instruction to add your new actor to the world.  As the world is 600 wide and 400 high, if we add the new actor at 300, 200 then it should be in the middle of the screen.  As it has no image, it will be a green foot.  
+* Beneath this line, add the instruction to add your new actor to the world.  As the world is 600 wide and 400 high, if we add the new actor at 300, 200 then it should be in the middle of the screen.  
+
+        Spaceman spaceman = new Spaceman();  
+        addObject(spaceman, 300, 200);  
+
+As it has no image, it will be a *green foot*.  
 
 ![New scenario](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/GreenfootHow-Tos/newScenario.PNG)  
 
