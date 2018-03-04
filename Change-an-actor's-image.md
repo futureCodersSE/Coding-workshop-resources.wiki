@@ -8,13 +8,13 @@ You can practice setting an actor's image using some 'worm' pictures that have b
 
 Open the editor for your actor.
 
-In the act() method, add the instruction to set the image (see above).  You must specify where the image is in relation to the actor.  
+In the act() method, add the instruction to set the image (see above).  You must specify where the image is in relation to the actor.  Because the code is in the actor, you don't need to put the actor's name in front of setImage() this time.  
 
-e.g.  spaceman.setImage("images/green-worm-right.png");  
+e.g.  setImage("images/red-worm-right.png");  
 
 Once the game is running you can add the instruction to change the image wherever it is appropriate.
 
 ### TRY THIS
 
-Add an instruction into the act() method for your actor, so that when you click the Play button, the actor change's its image.  How about using "images/red-worm-right.png"?
+Add an instruction into the act() method for your actor, so that when you click the Play button, the actor change's its image.  How about using "images/red-worm-right.png"?  Reset the game and the worm has the original image, click on Play and the worm's nose and antennae become red.
 
