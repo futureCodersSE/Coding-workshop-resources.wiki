@@ -1,4 +1,4 @@
-# Create a completely new Actor with a set of sprite images.
+# Create a new scenario and a completely new Actor with its own image.
 
 1. Close all open scenarios and create a new scenario:  
   
