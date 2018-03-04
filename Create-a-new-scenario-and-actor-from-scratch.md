@@ -1,4 +1,4 @@
-# Create a new scenario and a completely new Actor with its own image.
+# Create a new scenario and a completely new Actor.
 
 1. Close all open scenarios and create a new scenario:  
   
