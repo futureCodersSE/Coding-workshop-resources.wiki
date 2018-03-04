@@ -16,6 +16,7 @@ Your worm will move when an arrow key has been pressed
 You will add two walls:  
 * one wall is vertical and runs from (110, 0) to (110, 320)  
 * one wall is horizontal and runs from (110, 320) to (300, 320)  
+The worm will not walk into a wall (only move if there is no wall in the space you want to move into - use the instruction if(getOneObjectAtOffset(0,1,Shamrock.class) == null){
 
 ## Coder 2:
 
@@ -40,3 +41,7 @@ THEN add some code to get the red worm to destroy the green worm if it catches i
 ##  Gamify  
 
 Add a new actor, an apple in the middle of the game board.  The first worm to eat the apple is the winner.
+
+## Further challenge  
+
+
