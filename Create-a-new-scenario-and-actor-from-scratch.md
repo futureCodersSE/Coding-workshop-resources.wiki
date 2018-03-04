@@ -13,7 +13,7 @@
 4.  Create a new Actor without an image  
 
 * Right click on the Actor box and select New Subclass...  
-* Select the Image Category that most closely describes the sort of Actor you are making (is it an animal, some transport, * etc)  
+* Select the Image Category that most closely describes the sort of Actor you are making (is it an animal, some transport, etc)  
 * Select *Unspecified* as the Library image  
 * Give it a name (e.g. Spaceman)  
 * Click OK.  
