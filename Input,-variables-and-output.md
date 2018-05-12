@@ -22,7 +22,7 @@ The program outputs the actor in its new position
 
 If we want to identify the players in a game, we want to be able to input the player’s name, process it by adding it to the player, and output the name on the game board.
 
-First download, and unzip, this [project called players](Coding Workshop Files/players.zip).  Save it in the folder where you keep your Greenfoot projects.
+First download, and unzip, this [project called players](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/Coding+Workshop+Files/players.zip).  Save it in the folder where you keep your Greenfoot projects.
 
 The players project has a player object already added.  You will make it ask for the player’s name and then add the player’s name and a score of 0 to the top left corner of the screen.
 
