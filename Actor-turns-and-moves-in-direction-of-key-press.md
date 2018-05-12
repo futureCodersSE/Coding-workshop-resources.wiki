@@ -12,7 +12,7 @@ Test for moving:
 1.  Place the Actor in the world.  Click Play.  The Actor should not move.
 2.  Place the Actor in the world.  Click Play.  Press the right arrow key.  The Actor should move right. 
 
-Now let's get the Actor to move left when the left arrow key is pressed and right when the right arrow key is pressed.  
+Now let's get the Actor to turn and move left when the left arrow key is pressed and turn and move right when the right arrow key is pressed.  
 
 To do this we will need to tell it to face the other way.  We will do this by setting its rotation to 180 for left and to 0 for right.  
   
