@@ -4,7 +4,9 @@
 
 ***
 
-# [How-to guides](how-to-guides) 
+# Quick guides
+
+[How-to guides](how-to-guides) 
 
 ***
 
