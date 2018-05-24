@@ -19,4 +19,4 @@ Greenfoot is a Java development environment that has a lot of code already writt
 Using Greenfoot means that you don’t have to spend a long time learning how to program the game world and that many of the more common functions of an actor have already been programmed.  So you can concentrate on learning the instructions to make the actors do the things that make the games fun.
 
 ## What do I need to run Greenfoot?
-You will need to download Greenfoot from https://www.greenfoot.org/download.  You might also need Java SDK but it will should tell you this.
+You will need to download Greenfoot from https://www.greenfoot.org/download.  You might also need Java SDK but it should tell you this.
