@@ -2,7 +2,7 @@
 
 [Introduction to Greenfoot](introduction-to-greenfoot)  
 [Worlds and Actors](worlds-and-actors)  
-[Movement, direction and random turning](movement-direction-and-random-turning)  
+[Movement, direction and random turning](movement,-direction-and-random-turning)  
 [Controlling direction using the arrow keys](controlling-direction-using-the-arrow-keys)
 
 ***
