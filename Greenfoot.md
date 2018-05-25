@@ -15,7 +15,8 @@
 
 # Greenfoot projects
 
-[Natural World project - start to build a world](natural-world-project)
+[Natural World project - start to build a world](natural-world-project)  
+[Bug and rocks project](bug-and-rocks-project)  
 [Getting started with Greenfoot scenarios](getting-started-with-greenfoot-scenarios-wombat-and-fish-project)  
 [Space Rocks Game Project](space-rocks-game-project)  
 [Water Bug Game Project](water-bug-game)  
