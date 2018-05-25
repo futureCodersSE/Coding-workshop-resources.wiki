@@ -6,8 +6,12 @@
 * Create a flower actor - call it Flower and select a flower image for it
 * Create a bee actor - call it Bee and select a bee image for it
 * Create a tree actor - call it Tree and select a tree image for it
+* Place the actors in the world (add code to the world)
+* Set the background image
+
 
 ![Greenfoot classes](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/Coding+Workshop+Files/ChangeTheWorld.PNG)
+
 ## Create a new world - call it NaturalWorld
 There is already a world created and it is called MyWorld.  You can change its name to NaturalWorld by changing its code.  Double-click on MyWorld and this will open the code editor
 
@@ -16,6 +20,7 @@ You will see the word MyWorld in there **FOUR **times.  To change the name to Na
 Worlds and Actors are Java CLASSES.  The rule is that class names always start with a capital letter and can’t have spaces, so you call the world **N**aturalWorld rather than naturalWorld and the capital **W** makes it easier to read as two words.
 
 Change it to look like this:
+
 ![NaturalWorld code](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/Coding+Workshop+Files/NaturalWorldCode.PNG)
 
 All the code for setting up the game world goes in the **CONSTRUCTOR**.  The line in _italics _is a **COMMENT **and helps you to understand what the following line of code does.
@@ -29,6 +34,7 @@ All the code for setting up the game world goes in the **CONSTRUCTOR**.  The lin
 
 
 Create an ant actor - call it Ant and select an ant image for it
+
 ![Add an ant](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/Coding+Workshop+Files/AddAnAnt.PNG) 
 
 An ant will be a **sub-class** of Actor.  This means that it will be able to do all the Actor stuff but you can add whatever code you want to make it act as an ant.
@@ -38,10 +44,12 @@ An ant will be a **sub-class** of Actor.  This means that it will be able to do 
 * Find a picture of an ant (in animals) to set its image from the start
 * Type the name of the new actor - Ant
 * Click on OK
+
 ![Add new sub-class](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/Coding+Workshop+Files/NewSubClass.PNG)
 
 ## Create the other actors
 You can add the rock, flower, bee and tree in the same way.
+
 ![New actors added](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/Coding+Workshop+Files/ActorsGallery.PNG)
 
 ## Now place the actors in the world
