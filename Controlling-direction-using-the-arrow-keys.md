@@ -13,7 +13,7 @@ The Greenfoot instruction for checking if the right arrow key has been pressed i
 </pre>
 The arrow keys are named after their direction so the right arrow key is called “right”,other keys are named after the letter that would be typed so the a key is called “A” or “a” (both do the same thing).
 
-BUT
+**BUT**
 
 Greenfoot.isKeyDown(“right”) is a question not an instruction so it needs to go with an instruction.  
 
@@ -22,7 +22,7 @@ Greenfoot.isKeyDown(“right”) is a question not an instruction so it needs to
 Sometimes you want the program to do something **only if** something has happened (like a key being pressed).
 
 For this you use an **if statement**  
->pre>
+<pre>
 	if(Greenfoot.isKeyDown(“right”)){
 		//add the code in here that should run if the right arrow key is pressed
 	}
@@ -48,4 +48,4 @@ e.g.
 		setRotation(0);
 	}
 </pre>
-BUT - the degrees will depend on the way your actor is facing at the start - adjust the degrees to make it look right.
+**BUT **- the degrees will depend on the way your actor is facing at the start - adjust the degrees to make it look right.
