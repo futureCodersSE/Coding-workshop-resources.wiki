@@ -1,4 +1,3 @@
-# Controlling direction using the arrow keys
 ## You should already know:
 * How to create a world with a background
 * How to add an actor with an image
