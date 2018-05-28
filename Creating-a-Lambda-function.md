@@ -6,7 +6,7 @@ Install the AWS Toolkit
 
 In Eclipse go to the Help menu and select Install New Software
 Help --> Install New Software:  
-Fill in as shown  ![Installing toolkit](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/AlexaSkills/InstallAWS.PNG)
+Fill in as shown  ![Installing toolkit](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/AlexaSkills/InstallAWSToolkit.PNG)
 
 Click through the next couple of screens, accept the licence agreement and click Finish  
 
