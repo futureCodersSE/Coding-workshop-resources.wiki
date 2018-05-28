@@ -27,13 +27,13 @@ Alexa says *replace this with your own message*  (you will change this in the Ja
 Add a new intent called HelloIntent
 
 
-### add the sample utterances
+### Add the sample utterances
 
 We will add four sample utterances.  When Alexa has said the welcome message she will wait for you to say one of the sample utterances for an intent.  To ask Alexa to greet you, you might say "greet me" or "tell me hello" or "say hi" or "say hello".  These are sample utterances for the HelloIntent.  
 
-### later on you will learn to use interfaces but there won't be any need for them yet
+### Later on you will learn to use interfaces but there won't be any need for them yet
 
-### set the Endpoint
+### Set the Endpoint
 
 This will eventually be the ID of the lambda function you will write to run the skill.  You will need to leave this blank for now.
 
