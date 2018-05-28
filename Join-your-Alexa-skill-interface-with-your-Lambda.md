@@ -24,7 +24,7 @@ Finally  COPY THE LAMBDA ARN (in the top right of the page)
 
 Now let's test the skill.  Go back to the developer console and open the DemoAlexa skill.  Open the Endpoints section, then paste the Lambda ARN into the Default region box.  Click on Save.  
 
-![Link Lambda ARN](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/AlexaSkills/LInkLambdaARN.PNG)  
+![Adding the ARN](https://s3.eu-west-2.amazonaws.com/fc-workshop-resources/Alexa-Skills-Workshops/AddingARN.PNG)
 
 ### Go to the Test section and test your skill.  
 You can either type the words in or you can speak.
