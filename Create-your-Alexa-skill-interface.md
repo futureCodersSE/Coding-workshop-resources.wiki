@@ -31,7 +31,9 @@ Add a new intent called HelloIntent
 
 We will add four sample utterances.  When Alexa has said the welcome message she will wait for you to say one of the sample utterances for an intent.  To ask Alexa to greet you, you might say "greet me" or "tell me hello" or "say hi" or "say hello".  These are sample utterances for the HelloIntent.  
 
-### Later on you will learn to use interfaces but there won't be any need for them yet
+### Skip the interfaces for now
+
+Later on you will learn to use interfaces but there won't be any need for them yet
 
 ### Set the Endpoint
 
