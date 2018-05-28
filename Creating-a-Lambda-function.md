@@ -6,7 +6,7 @@ Install the AWS Toolkit
 
 In Eclipse go to the Help menu and select Install New Software
 Help --> Install New Software:  
-Fill in as shown  ![Installing toolkit](https://s3.eu-west-2.amazonaws.com/fc-workshop-resources/Alexa-Skills-Workshops/SetUpEclipseForAWS.PNG)
+Fill in as shown  ![Installing toolkit](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/AlexaSkills/InstallingAWS.PNG)
 
 Click through the next couple of screens, accept the licence agreement and click Finish  
 
@@ -84,7 +84,7 @@ The keys allow the function to be uploaded to the right account and to have perm
 
 In Eclipse, open the drop down next to the ![AWS Icon](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/AlexaSkills/AWSIcon.PNG) and select Preferences (at the bottom).
 
-![Entering access keys](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/AlexaSkills/accessKeys.PNG)  
+![Entering access keys](https://s3.eu-west-2.amazonaws.com/fc-workshop-resources/Alexa-Skills-Workshops/SetUpEclipseForAWS.PNG)  
 
 Once you have applied this you can upload your function.  
 
