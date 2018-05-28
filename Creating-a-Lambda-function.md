@@ -14,15 +14,15 @@ A new icon will be in the toolbar  ![AWS Icon](https://s3.eu-west-2.amazonaws.co
 
 ### **You are now set up to create a lambda function in Eclipse**  
 
-To make it fairly simple to get started with this a project has been set up for you.  Download it and unzip it.  Save the *HelloThere* folder in your Documents folder.  
+To make it fairly simple to get started with this a project has been set up for you.  Download it and unzip it.  Save the *DemoAlexaLambda* folder in your Documents folder.  
 
-[HelloThere Project Template](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/AlexaSkills/HelloThere.zip) 
+[DemoAlexaLambda template code](https://s3.eu-west-2.amazonaws.com/fc-workshop-resources/Alexa-Skills-Workshops/DemoAlexaLambda.zip) 
 
-## Open the HelloThere project in Eclipse
+## Open the DemoAlexaLambda project in Eclipse
 
-In Eclipse, select *Open Projects from FileSystem*, click on Directory, browse to the HelloThere folder, select it and click on OK.  Then click on Finish.
+In Eclipse, select *Open Projects from FileSystem*, click on Directory, browse to the DemoAlexaLambda folder, select it and click on OK.  Then click on Finish.
 
-In the Package Explorer pane (on the left) you should see the HelloThere folder.  Double click to open the folder, then open the src/main/java folder and then the com.amazonaws.lambda.demo package.  You will see a class already there - HelloSpeechletRequestStreamHandler.java.   This class deals with the interaction with the Alexa skill you have made in the Developer Console.   Double click to open it:
+In the Package Explorer pane (on the left) you should see the DemoAlexaLambda folder.  Double click to open the folder, then open the src/main/java folder and then the com.amazonaws.lambda.demo package.  You will see a class already there - DemoAlexaSpeechletRequestStreamHandler.java.   This class deals with the interaction with the Alexa skill you have made in the Developer Console.   Double click to open it:
 
 ![Project in the Package Explorer](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/AlexaSkills/OpenProject.PNG)
 
@@ -30,7 +30,7 @@ In the Package Explorer pane (on the left) you should see the HelloThere folder.
 
 The only thing you will need to do with this class is to add your Alexa Skill ID where indicated.  Copy it from your skill and paste it in.  Then Save.
 
-## Open and edit the HelloSpeechlet class to make the HelloThere AlexaSkill
+## Open and edit the DemoAlexaSpeechlet class to make the DemoAlexa AlexaSkill
 
 First, let's have a look at the code and try to make some sense of it:  
 
@@ -40,68 +40,37 @@ These import objects from the Alexa speech libraries so that they can be used by
 
 ###2. the class header
 
-public class HelloSpeechlet implements Speechlet {  
+public class DemoAlexaSpeechlet implements SpeechletV2 {  
 
-This allows your class *HelloSpeechlet* to be able to do all the things that a Speechlet can already do and a few more things that you are going to add in the class.  This is useful as it means that some of the code you need is in the Speechlet and that keeps the HelloSpeechlet class clear of code and, therefore, easier to read.  
+This allows your class *DemoAlexaSpeechlet * to be able to do all the things that a SpeechletV2 can already do and a few more things that you are going to add in the class.  This is useful as it means that some of the code you need is in the SpeechletV2 and that keeps the DemoAlexaSpeechlet class clear of code and, therefore, easier to read.  
 
 ###3. @Override  
 
-This means that the code in the method below the @Override line is redefining what a Speechlet does to customise it for your skill.  The *public void onSessionStarted(...* and the *public void onSessionEnded(...* methods will not do anything in this skill and so are both empty.  
+This means that the code in the method below the @Override line is redefining what a SpeechletV2 does to customise it for your skill.  The *public void onSessionStarted(...* and the *public void onSessionEnded(...* methods will not do anything in this skill and so are both empty.  
 
 ###4.  onLaunch and onIntent
-These methods are where the skill will happen and we will come back to these.  
+onLaunch() runs when the skill is launched and will deliver the welcome response "Welcome to the demo Alexa skill by future coders".  
 
-###5.  // ALL CODE WRITTEN BELOW HERE DEALS WITH MAKING ALEXA SPEAK  
-
-There are two methods **conversationMessage** and **finalMessage** below this line in the class.  
-
-    // conversationMessage says a given message and waits for a response   
-    private SpeechletResponse conversationMessage(String message) {  
-
-and  
-
-    // finalMessage says a given message and ends the session   
-    private SpeechletResponse finalMessage(String message) {   
-
-You will use these in response to *intents*
-
-## Now let's code the skill logic.
-
-First - let's deal with the message when the skill starts up.  
-
-We want it to say "Hello there, are you well?" when we invoke the skill.  To test that this will work we can use conversationMessage("Hello there, are you well?");  This will say the message and then wait for an answer from you.  We need to return this conversationMessage to the Alexa stream handler in order to get Alexa to speak.  
-
-add the line: return conversationMessage("Hello there, are you well?);  
-
-to the onLaunch(... method.  It will look similar to the code below:  
-
-    @Override  
-    public SpeechletResponse onLaunch(final LaunchRequest request, final Session session) throws SpeechletException {  
-    	return finalMessage("Hello there, are you well?");  
-    }  
-
-Second - let's add a response to the WellIntent (ie you said  *Yes I am thank you*)  
-
-The code needs to wait for the WellIntent to be activated (ie it waits for you to say *Yes I am thank you* and this triggers the intent.
-
-We need to add code to the onIntent(... method to tell it what to do if the WellIntent has been received:  
-First we need to get the current 'intent'.  The code to do this is:  
-
-        //get the current intent  
-    	Intent intent = request.getIntent();  
-        String intentName = (intent != null) ? intent.getName() : null;  
-
-Next we need to find out if the intent was the WellIntent (ie you said *Yes I am thank you*)  
-So if you said *Yes I am thank you*, which is the sample utterance for the WellIntent, then an intent request with the name WellIntent will have been triggered and you can return the *That's great* message to Alexa and then stop the skill.  If it wasn't WellIntent then something was said that Alexa didn't understand and she will be told that the intent was invalid.  
-
-        if(intentName.equals("WellIntent")) {  
-        	return finalMessage("That's great");  
+onIntent() will run when something is said that matches a sample utterance for an intent.  It will determine which intent this was and then run the code that you associate with this intent.  In general, it will also have a 'catch all' to deal with anything is doesn't recognise.  
+<pre>
+        if (intentName.equals("helloIntent")) {
+            return helloResponse();
+        } else {
+            return unknownCommandResponse();
         }  
-        else {  
-        	throw new SpeechletException("Invalid Intent");  
-        }  
+</pre>
 
-### Now you are ready to give it a try.  
+###5.  *private SpeechletResponse speakMessage(String message, boolean finalMessage) {*  this is the code to get Alexa to speak a message.  It needs to know the message to speak and whether this is the final message of the skill or whether it will be followed by more conversation
+
+###6.  // ALL CODE WRITTEN BELOW HERE DEALS WITH MAKING ALEXA SPEAK FOR YOUR PARTICULAR SKILL    
+
+All methods below here deal with the delivery of a particular message, mostly in response to an intent:   
+*welcomeResponse()*  
+*unknownCommandResponse()*  
+*helloResponse()*  
+  
+
+### You will need to upload the code to your AWS account (not the developer one).  
 
 You will need to get access keys to your amazon account.
 
@@ -125,7 +94,7 @@ Right click on the project name  ![Project in the Package Explorer](https://s3.e
 
 ![Upload Lambda Function](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/AlexaSkills/UploadLambda.PNG)  
 
-Create a new function and call it HelloThere.  Click on Next.
+Create a new function and call it DemoAlexa.  Click on Next.
 
 On the next screen, enter a description of the function, select lambda-basic-execution as the IAM Role and create a new bucket.
 
