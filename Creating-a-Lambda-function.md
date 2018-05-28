@@ -92,12 +92,12 @@ Once you have applied this you can upload your function.
 
 Right click on the project name  ![Project in the Package Explorer](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/AlexaSkills/OpenProject.PNG)  then select Upload Function to AWS Lambda from the Amazon Web Services sub-menu.
 
-![Upload Lambda Function](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/AlexaSkills/UploadLambda.PNG)  
+![Upload Lambda Function](https://s3.eu-west-2.amazonaws.com/fc-workshop-resources/Alexa-Skills-Workshops/Upload1.PNG)  
 
 Create a new function and call it DemoAlexa.  Click on Next.
 
 On the next screen, enter a description of the function, select lambda-basic-execution as the IAM Role and create a new bucket.
 
-![Upload lambda](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/AlexaSkills/UploadLambda2.PNG)  
+![Upload lambda](https://s3.eu-west-2.amazonaws.com/fc-workshop-resources/Alexa-Skills-Workshops/Upload2.PNG)  
 
 [Now join it all together](join-your-alexa-skill-interface-with-your-lambda)  
