@@ -4,7 +4,7 @@
 [Worlds and Actors](worlds-and-actors)  
 [Movement, direction and random turning (introducing **variables**)](movement,-direction-and-random-turning)  
 [Controlling direction using the arrow keys (introducing **selection**)](controlling-direction-using-the-arrow-keys)  
-[Controlling movement and direction with arrow keys](moving-with-arrow-keys)  
+[Controlling movement and direction with arrow keys](actor-moves-in-direction-of-key-press)  
 [Making a wall of objects (introducing **repetition**)](making-a-wall-of-objects)  
 [Detecting collisions and playing sounds](collision-detection-and-sound)  
 
