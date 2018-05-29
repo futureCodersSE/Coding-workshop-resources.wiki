@@ -6,7 +6,7 @@
 [Controlling direction using the arrow keys (introducing **selection**)](controlling-direction-using-the-arrow-keys)  
 [Controlling movement and direction with arrow keys](actor-moves-in-direction-of-key-press)  
 [Making a wall of objects (introducing **repetition**)](create-a-wall-of-obstacles)  
-[Detecting collisions and playing sounds](collision-detection-and-sound)  
+[Detecting collisions and playing sounds](add-collision-detection-and-sounds)  
 
 ***
 
@@ -20,6 +20,8 @@
 
 [Natural World project - start to build a world](natural-world-project)  
 [Bug and rocks project](bug-and-rocks-project)  
+[Ant and maze project](ant-and-maze-project)  
+
 [Getting started with Greenfoot scenarios](getting-started-with-greenfoot-scenarios-wombat-and-fish-project)  
 [Space Rocks Game Project](space-rocks-game-project)  
 [Water Bug Game Project](water-bug-game)  
