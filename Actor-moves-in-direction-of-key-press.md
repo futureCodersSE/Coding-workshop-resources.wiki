@@ -3,7 +3,7 @@ To get an Actor to move only when a key is pressed, we need to put a condition o
 Let's start by getting an actor to move only when the right arrow key is pressed (as this is usually the direction that the Actor is facing).  
 
 We need to add an *if* statement before the instruction to move so that it will only move if a particular thing has happened.  In our case, the thing that needs to happen is that the right arrow key is pressed.  
->pre>
+<pre>
        if(Greenfoot.isKeyDown("right")){  
             //move one space to the right  
        }  
