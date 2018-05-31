@@ -8,6 +8,7 @@
 [Making a wall of objects (introducing **repetition**)](create-a-wall-of-obstacles)  
 [Detecting collisions and playing sounds](add-collision-detection-and-sounds)  
 [Actor removes another actor](actor-removes-another-actor)  
+[Detecting the state of the world](detecting-the-state-of-the-world)  
 
 
 ***
