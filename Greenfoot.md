@@ -9,6 +9,7 @@
 [Detecting collisions and playing sounds](add-collision-detection-and-sounds)  
 [Actor removes another actor](actor-removes-another-actor)  
 [Detecting the state of the world and stopping the game](detecting-the-state-of-the-world-and-stopping-the-game)  
+[Timers](timers)  
 
 
 ***
