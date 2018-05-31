@@ -11,6 +11,7 @@
 [Detecting the state of the world and stopping the game](detecting-the-state-of-the-world-and-stopping-the-game)  
 [Timers](timers)  
 [Scores](scores)
+[Flags](flags)  
 
 ***
 
