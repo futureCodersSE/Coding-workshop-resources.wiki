@@ -7,6 +7,8 @@
 [Controlling movement and direction with arrow keys](actor-moves-in-direction-of-key-press)  
 [Making a wall of objects (introducing **repetition**)](create-a-wall-of-obstacles)  
 [Detecting collisions and playing sounds](add-collision-detection-and-sounds)  
+[Actor removes another actor](actor-removes-another-actor)  
+
 
 ***
 
