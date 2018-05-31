@@ -10,7 +10,7 @@
 [Actor removes another actor](actor-removes-another-actor)  
 [Detecting the state of the world and stopping the game](detecting-the-state-of-the-world-and-stopping-the-game)  
 [Timers](timers)  
-[Scores](scores)
+[Scores](scores)  
 [Flags](flags)  
 
 ***
