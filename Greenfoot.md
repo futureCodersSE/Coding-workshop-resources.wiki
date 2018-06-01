@@ -28,7 +28,7 @@
 [Bug and maze project](bug-and-maze-project)  
 [Maze game project](maze-game-project)
 
-### Other projects
+### Other projects to try   
 [Getting started with Greenfoot scenarios](getting-started-with-greenfoot-scenarios-wombat-and-fish-project)  
 [Space Rocks Game Project](space-rocks-game-project)  
 [Water Bug Game Project](water-bug-game)  
