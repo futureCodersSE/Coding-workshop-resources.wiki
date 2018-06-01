@@ -25,7 +25,8 @@
 
 [Natural World project - start to build a world](natural-world-project)  
 [Bug and rocks project](bug-and-rocks-project)  
-[Ant and maze project](bug-and-maze-project)  
+[Bug and maze project](bug-and-maze-project)  
+[Maze game project](maze-game-project)
 
 [Getting started with Greenfoot scenarios](getting-started-with-greenfoot-scenarios-wombat-and-fish-project)  
 [Space Rocks Game Project](space-rocks-game-project)  
