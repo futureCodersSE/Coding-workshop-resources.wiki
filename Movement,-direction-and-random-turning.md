@@ -96,4 +96,6 @@ Now try this (you should get some turning the other way.
 	move(1);
 </pre>
 
-**Try some other sets of random numbers**
+**Try some other sets of random numbers**  
+
+[Back to contents](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/greenfoot) --|-- [Next tutorial - Controlling direction using the arrow keys]https://github.com/futureCodersSE/Coding-workshop-resources/wiki/controlling-direction-using-the-arrow-keys)
