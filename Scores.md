@@ -78,6 +78,6 @@ Add the line showText("Score " + nelly.getScore(), 280, 40); to the public void 
             Greenfoot.stop();
         }
     }
-<pre>
+</pre>
 
 [Back to contents](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/greenfoot) --|-- [Next tutorial - Flags](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/flags)  
