@@ -23,4 +23,6 @@ Do do this we use a for() look again and we tell it to start x at 50, keep loopi
         for(int x=50; x < 300; x=x+10){
             addObject(new Shamrock(), x, 250);
         }
-</pre>
+</pre>  
+
+[Back to contents](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/greenfoot) --|-- [Next tutorial - Collision detection and sounds](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/add-collision-detection-and-sounds)
