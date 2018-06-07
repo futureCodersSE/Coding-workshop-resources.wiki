@@ -31,4 +31,6 @@ Then if the Frog has detected that an Ant is in the same space, it will ask the 
 ![Frog removes Ant](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/PictureFiles+for+GitHub+Pages/GreenfootHow-Tos/FrogRemoveWaterBug.PNG)  
 
 Test for Frog removing Ant:  
-1.  Add a Frog to the world, add an Ant to the world in the Frog's path.  Click the play button.  The Frog should move in a straight line.  When it reaches the Ant , the Ant will disappear.  The Frog will keep moving until it gets to the edge of the world, then stop.
+1.  Add a Frog to the world, add an Ant to the world in the Frog's path.  Click the play button.  The Frog should move in a straight line.  When it reaches the Ant , the Ant will disappear.  The Frog will keep moving until it gets to the edge of the world, then stop.  
+
+[Back to contents](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/greenfoot) --|-- [Next tutorial - Detecting the state of the world and stopping the game](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/detecting-the-state-of-the-world-and-stopping-the-game)
