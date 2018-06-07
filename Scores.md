@@ -66,7 +66,7 @@ This shows the score value centred on the co-ordinates 280,40.
 Add the line:
 <pre>
      showText("Score " + nelly.getScore(), 280, 40);
-<pre>
+</pre>
 to the public ElephantWorld() function.  Add it at the top of the function.
 
 ## Showing the current score:
