@@ -12,3 +12,5 @@ Greenfoot allows you do to these without code BUT this is a coding workshop so i
 This is a character or object in a game.  You can set or change an actor’s image, make it move, rotate it, get it to detect when it hits another object and many more things.
 
 ![Greentoot actor](https://s3.eu-west-2.amazonaws.com/aws-futurecoders-files/Coding+Workshop+Files/Actors.PNG) 
+
+[Back to contents](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/greenfoot) --|-- [Next tutorial - Worlds and Actors](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/)
