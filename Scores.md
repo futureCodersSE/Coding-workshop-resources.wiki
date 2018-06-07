@@ -79,3 +79,5 @@ Add the line showText("Score " + nelly.getScore(), 280, 40); to the public void 
         }
     }
 <pre>
+
+[Back to contents](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/greenfoot) --|-- [Next tutorial - Worlds and Actors](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/flags)
