@@ -98,4 +98,4 @@ Now try this (you should get some turning the other way.
 
 **Try some other sets of random numbers**  
 
-[Back to contents](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/greenfoot) --|-- [Next tutorial - Controlling direction using the arrow keys](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/controlling-direction-using-the-arrow-keys)
+[Back to contents](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/greenfoot) --|-- [Next tutorial - Controlling moving and direction using the arrow keys](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/controlling-direction-using-the-arrow-keys)
