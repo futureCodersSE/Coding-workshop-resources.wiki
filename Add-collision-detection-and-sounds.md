@@ -45,3 +45,5 @@ Then add the code to get it to scream when it touches an ant.  You will need to 
 ## Test for Frog screaming at Ant:  
 
 1.  Add a Frog to the world, add an Ant to the world in the Frog's path.  Click the play button.  The Frog should move in a straight line.  When it reaches the Ant , there will be a scream sound.  The Frog will keep moving until it gets to the edge of the world, then stop.
+
+[Back to contents](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/greenfoot) --|-- [Next tutorial - Actor remove another actor](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/actor-removes-another-actor)
