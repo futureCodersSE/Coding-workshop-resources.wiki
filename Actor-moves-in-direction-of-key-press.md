@@ -72,3 +72,5 @@ Test for arrow keys controlling the Actor:
 1.  Place an Actor in the world and click the Play button.  The actor will move right when the right arrow key is pressed, left when the left arrow key is pressed, up when the up arrow key is pressed and down when the down arrow key is pressed.  When no key is pressed it stays still.  
 
 **TRY THIS** change the keys that control the Actor to a (left) s (down) d (right) and w (up).  
+
+[Back to contents](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/greenfoot) --|-- [Next tutorial - Create a wall of obstacles using repetition](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/create-a-wall-of-obstacles)  
