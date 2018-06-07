@@ -48,4 +48,6 @@ e.g.
 		setRotation(0);
 	}
 </pre>
-**BUT **- the degrees will depend on the way your actor is facing at the start - adjust the degrees to make it look right.
+**BUT **- the degrees will depend on the way your actor is facing at the start - adjust the degrees to make it look right.  
+
+[Back to contents](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/greenfoot) --|-- [Next tutorial - Controlling direction with arrow keys](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/actor-moves-in-direction-of-key-press)
