@@ -21,4 +21,4 @@ Using Greenfoot means that you don’t have to spend a long time learning how to
 ## What do I need to run Greenfoot?
 You will need to download Greenfoot from https://www.greenfoot.org/download.  You might also need Java SDK but it should tell you this.  
 
-[Back to contents](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/greenfoot-tutorials) --|-- [Next tutorial - Worlds and Actors](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/worlds-and-actors)
+[Back to contents](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/greenfoot) --|-- [Next tutorial - Worlds and Actors](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/worlds-and-actors)
