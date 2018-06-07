@@ -47,3 +47,5 @@ Add the line showText(““Time left: “ + timer, 120, 40) to the public void 
         }
     }
 </pre>
+
+[Back to contents](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/greenfoot) --|-- [Next tutorial - Worlds and Actors](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/scores)
