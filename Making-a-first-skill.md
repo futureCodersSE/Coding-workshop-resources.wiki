@@ -37,13 +37,14 @@ Do the same for the other two intents.
 
 ## You are now ready to create your skill in the AWS interface, and a lambda function.
 
-1. Login to your developer account and create a new skill  
+1. Login to your developer account and create a new custom skill  
 2. Build the model with the information given above  
 3. Note the skill ID ready to add it to your lambda, java function.
 4. You are going to copy code from the example lambda that you made when learning to create a skill.    
 5. Open Eclipse and, from the AWS menu, select new AWS Lambda Java Project.  
 <pre>
             Project name: LookAfterMe  
+            Class name: LookAfterMeSpeechletRequestStreamHandler  
             Input type: Custom  
             --Everything else should be left the same--
 </pre>
