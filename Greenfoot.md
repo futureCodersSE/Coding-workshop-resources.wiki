@@ -27,13 +27,13 @@
 [Bug and rocks project](bug-and-rocks-project)  
 [Bug and maze project](bug-and-maze-project)  
 [Maze game project](maze-game-project)
+[Hit the Wall project](hit-the-wall)  
 
 ### Other projects to try   
 [Getting started with Greenfoot scenarios](getting-started-with-greenfoot-scenarios-wombat-and-fish-project)  
 [Space Rocks Game Project](space-rocks-game-project)  
 [Water Bug Game Project](water-bug-game)  
-[Maze Game pairs project](project-create-a-maze-game-two-players-work-in-pairs)  
-[Hit the Wall project](hit-the-wall)    
+[Maze Game pairs project](project-create-a-maze-game-two-players-work-in-pairs)    
 
 ***
 
