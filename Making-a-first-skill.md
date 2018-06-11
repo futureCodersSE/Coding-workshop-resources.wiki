@@ -48,4 +48,20 @@ Do the same for the other two intents.
             Input type: Custom  
             --Everything else should be left the same--
 </pre>
-6. 
+6. You will need to change the code to the right format and so you should copy the code from the SpeechletStreamHandler for your DemoAlexa app and change all occurrence of DemoAlexaSpeechlet to LookAfterMeSpeechlet. (There will be two of these).
+7. Create a new class and call it LookAfterMeSpeechlet.  Again, copy the code from the DemoAlexa project and change DemoAlexaSpeechlet to LookAfterMeSpeechlet.  
+8. Now you can add your intents into the onIntent function:
+<pre>
+        // deal with all the possible intents
+        if (intentName.equals("greatIntent")) {
+            return greatResponse();
+        }
+        else if (intentName.equals("okayIntent")) {
+                return okayResponse();
+        }
+        else if (intentName.equals("notSoGreatIntent")) {
+            return notSoGreatResponse();
+        else {
+            return unknownCommandResponse();
+        }
+</pre>
