@@ -65,3 +65,23 @@ Do the same for the other two intents.
             return unknownCommandResponse();
         }
 </pre>
+9. Edit the message for the Welcome response.
+10. For each intent, add a response (use the helloResponse from the DemoAlexa app as a guide but remove this from the code before you upload).
+11. You will notice that there is a lot of red underlining.  This is because Java uses libraries for a lot of code (so that it doesn't have to be built in).  If the link to the library is missing then it won't be able to interpret some instructions and will underline them in red.
+12.  You will need to add dependencies to the pom.xml file to point to where the Alexa instructions are kept.  Right click on pom.xml in the package explorer.  Select Open with... and Text editor.  It will open a new tab with the code in.
+You will add the Alexa Skills kit dependency:  
+<pre>
+    <dependency>
+    	<groupId>com.amazon.alexa</groupId>
+    	<artifactId>alexa-skills-kit</artifactId>
+    	<version>1.2</version>
+    </dependency>
+</pre>  
+
+Have a look at the pom.xml file in the DemoAlexa app to get an idea of where to put this code (it goes at the bottom of the dependencies list).  Once you have done this, all red underlining should disappear.
+
+## Finally
+
+Add the skill ID to your SpeechletStreamHandler class.  Upload the lambda to AWS.
+
+Add the ARN for your lambda to the endpoint section of your skill.  TEST
