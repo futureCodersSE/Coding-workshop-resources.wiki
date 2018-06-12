@@ -4,6 +4,7 @@
 [Create the Alexa interface](create-your-alexa-skill-interface)  
 [Create the lambda function](creating-a-lambda-function)  
 [Join the skill together](join-your-alexa-skill-interface-with-your-lambda)  
+[Making a first skill](making-a-first-skill)  
 
 # Alexa skills projects
 [Mind trainer project](mind-trainer-project)
