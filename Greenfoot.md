@@ -26,7 +26,7 @@
 [Natural World project - start to build a world](natural-world-project)  
 [Bug and rocks project](bug-and-rocks-project)  
 [Bug and maze project](bug-and-maze-project)  
-[Maze game project](maze-game-project)
+[Maze game project](maze-game-project)  
 [Hit the Wall project](hit-the-wall)  
 
 ### Other projects to try   
