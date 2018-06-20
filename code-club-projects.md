@@ -9,4 +9,6 @@
 [Create an illustrated story page](https://codeclubprojects.org/en-GB/webdev/tell-a-story/)  
 
 ## Moving on
+
+### Sunrise project  
 [Create an animated sunrise](https://codeclubprojects.org/en-GB/webdev/sunrise/)  
