@@ -5,7 +5,10 @@ Find here a set of tutorial projects designed to help those who attend our works
 Select your topic from the list below.
 
 ## Greenfoot
-[Greenfoot tutorial pages](greenfoot)
+[Greenfoot tutorial pages](greenfoot)  
+
+## HTML/CSS
+[Links to Code Club projects](code-club-projects)  
 
 ## Java
 [Java tutorial pages](java)  
