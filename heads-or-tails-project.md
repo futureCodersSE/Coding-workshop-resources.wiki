@@ -2,9 +2,7 @@
 
 For this project you will use a trinket to input some java code to make a game of heads or tails that works in the same way as the Alexa skill.  Once you have got this working correctly, you can copy the Responder code into your Java project Responder class.  
 
-`<embed><iframe src="https://trinket.io/embed/java/2de6bdbb47" width="100%" height="356" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen></iframe></embed>`
-
-For instructions on creating the game, download the [Heads or Tails game tutorial sheet](https://s3.eu-west-2.amazonaws.com/fc-workshop-resources/Alexa-Skills-Workshops/Heads+or++Tails+Game+Tutorial.pdf).
+Access a Trinket for trying your code [here](https://trinket.io/java/124ee506c9) and the instructions for creating the game can be downloaded on the [Heads or Tails game tutorial sheet](https://s3.eu-west-2.amazonaws.com/fc-workshop-resources/Alexa-Skills-Workshops/Heads+or++Tails+Game+Tutorial.pdf).
 
 # Create your own game
 How about a game of guess the suit?
