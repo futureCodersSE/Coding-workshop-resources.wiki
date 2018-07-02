@@ -81,4 +81,4 @@ Let’s change the background image of the world to a sandy image.
 Add more of these objects, remove some, add new objects, delete objects.
 Create the world code that sets the game world up as you want it.
 
-[Back to contents](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/greenfoot) --|-- [Next tutorial - movement, direction and random turning](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/movement-direction-and-random-turning)
+[Back to contents](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/greenfoot) --|-- [Next tutorial - movement, direction and random turning](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/movement,-direction-and-random-turning)
