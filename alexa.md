@@ -7,5 +7,5 @@
 [Making a first skill](making-a-first-skill)  
 
 # Alexa skills projects
-[Mind trainer project](mind-trainer-project)
+[Mind trainer project](mind-trainer-project)  
 [Heads or tails project](heads-or-tails-project)
