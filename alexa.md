@@ -8,3 +8,4 @@
 
 # Alexa skills projects
 [Mind trainer project](mind-trainer-project)
+[Heads or tails project](heads-or-tails-project)
