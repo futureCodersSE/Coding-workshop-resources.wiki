@@ -7,8 +7,9 @@ Select your topic from the list below.
 ## Greenfoot
 [Greenfoot tutorial pages](greenfoot)  
 
-## HTML/CSS
+## HTML/CSS/Javascript
 [Links to Code Club projects](code-club-projects)  
+[Javascript Yahtzee game with objects](yahtzee-with-objects)
 
 ## Java
 [Java tutorial pages](java)  
