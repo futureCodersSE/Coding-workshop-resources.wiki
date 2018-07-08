@@ -57,6 +57,7 @@ The code above will start to show the score when the elephant destroys its first
      }
 </pre>
 
+The constructor goes just below the section where you have added the variables (e.g. private static int score;)
 
 
 [Back to contents](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/greenfoot) --|-- [Next tutorial - Flags](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/flags)  
