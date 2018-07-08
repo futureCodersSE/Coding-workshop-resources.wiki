@@ -25,7 +25,7 @@ First decide when the score should change.  Let’s assume that you have a game 
 This code will go in the elephant's act() function.
 
 ## Showing the score in the world
-The score the elephant can ask the world to show the score.
+The elephant can ask the world to show the score.
 
 <pre>
     getWorld().showText("Score: " + score, 280, 40);
