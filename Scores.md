@@ -1,6 +1,6 @@
 # Scoring the game
 
-An actor often has a score.  This might be something that counts up each time it does something, or it might be something that counts down, like health
+An actor often has a score.  This might be something that counts up each time the actor does something, or it might be something that counts down, like health
 
 A simple way to implement a score would be to create a variable in the actor, some code to change the score at the right time and an instruction to ask the world to show the score on the screen.
 
