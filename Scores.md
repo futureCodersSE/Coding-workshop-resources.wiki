@@ -14,7 +14,7 @@ It needs to go into the section at the top of the actor's class code.
 
 ## Changing the score
 
-First decide when the score should change.  Let’s assume that you have a game where an elephant is travelling around and it destroys rocks when it hits them.  It’s score goes up by 10 each time it hits a rock..
+First decide when the score should change.  Let’s assume that you have a game where an elephant is travelling around and it destroys rocks when it hits them.  It’s score goes up by 10 each time it hits a rock.
 <pre>
         if(isTouching(Rock.class)){
             getWorld().removeObject(getOneObjectAtOffset(0,0,Rock.class));
@@ -22,7 +22,7 @@ First decide when the score should change.  Let’s assume that you have a game 
         }
 </pre>
 
-This code will go in the act() function.
+This code will go in the elephant's act() function.
 
 ## Showing the score in the world
 The score the elephant can ask the world to show the score.
