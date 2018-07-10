@@ -4,6 +4,9 @@
 
 All the code you need to make your Alexa skill work will go into the Responder class.  You will not need to change any code in the AlexaSkill class.  This emulates the way that the Eclipse project works - there is no need to change any code in the Speechlet class when you create your skill code.  
 
+## Access the Trinket 
+(an interactive example of the java code that you can edit and test before copying it into your java project for your skill).   [Trinket](https://trinket.io/java/124ee506c9)
+
 
 ### First, let’s get the Responder to return the right welcome message:  
 
