@@ -1,4 +1,4 @@
-# Make a Heads or Tails Alexa Skill
+# Make a Heads or Tails Alexa Skill prototype using Trinket
 
 ![Trinket](https://s3.eu-west-2.amazonaws.com/fc-workshop-resources/Alexa-Skills-Workshops/HeadsOrTailsTrinket.PNG)  
 
