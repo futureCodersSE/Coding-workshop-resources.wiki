@@ -15,7 +15,7 @@ If your Eclipse environment is set up correctly, the SkillTemplate project shoul
 </pre>
 (If you don’t have the ID yet, leave it for now but you must remember to come back and fill it in later).  
   
-That’s it.  You are now ready to program your skill.  All programming goes in the Responder.java file which defines the Responder class.  If you made the Heads or Tails game using [Trinket]() then you can just copy the code directly across into the Responder.java file in your Eclipse project.  IMPORTANT Make sure you leave the package reference (the very first line at the top of the file - probably _package com.amazonaws.lambda.demo;_) but you can replace the rest of the file with your Trinket code.  
+That’s it.  You are now ready to program your skill.  All programming goes in the Responder.java file which defines the Responder class.  If you made the Heads or Tails game following the [Trinket tutorial](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/trinket-java-responder) then you can just copy the code directly across from the Responder.java code in Trinket to replace the code in the Responder.java file in your Eclipse project.  IMPORTANT Make sure you leave the package reference (the very first line at the top of the file - probably _package com.amazonaws.lambda.demo;_) but you can replace the rest of the file with your Trinket code.  
 
 ### 6. There are three sections to fill in:
 * getWelcomeMessage() - add the first thing that Alexa will say when the skill is invoked.  
