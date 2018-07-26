@@ -44,7 +44,7 @@ Add code to the Lizard’s act function to get it to move continuously and turn 
             setRotation(0);            
         }
         
-        //move continuously
+        //continuous movement - move each time the lizard acts 
         move(1);
     }    
 </pre>
@@ -114,4 +114,4 @@ The instruction will now look like this:
         }
 </pre>  
 
-Once you are happy with this, have a go at the 
+Once you are happy with this, have a go at the [Bumper Cars Project](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/bumper-cars-project)
