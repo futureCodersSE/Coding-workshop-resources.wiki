@@ -50,4 +50,4 @@ The following code will do this.  Set the flag to true whenever the elephant is 
 
 ## TEST THIS - hopefully it should work.  
 
-[Back to contents](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/greenfoot)
+[Back to contents](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/greenfoot) --|-- [Next tutorial - Blocking and Bouncing](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/blocking+and+bouncing)  
