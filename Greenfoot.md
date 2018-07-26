@@ -12,6 +12,7 @@
 [Timers](timers)  
 [Scores](scores)  
 [Flags](flags)  
+[Blocking and bouncing](blocking-and-bouncing)  
 
 ***
 
@@ -28,6 +29,7 @@
 [Bug and maze project](bug-and-maze-project)  
 [Maze game project](maze-game-project)  
 [Hit the Wall project](hit-the-wall)  
+[Bumper cars project](bumper-cars-project)  
 
 ### Other projects to try   
 [Getting started with Greenfoot scenarios](getting-started-with-greenfoot-scenarios-wombat-and-fish-project)  
