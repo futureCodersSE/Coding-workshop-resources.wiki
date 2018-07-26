@@ -60,10 +60,10 @@ Before the lizard moves it will look at the place in front of it and will _only 
 
 The place in front will depend on which way the lizard is travelling (its rotation).  
 
-If the rotation is 0 then the place in front is at an offset of 1 in the x-direction and 0 in the y-direction.  
-If the rotation is 90 then the place in front is at an offset of 1 in the y-direction and 0 in the x-direction.  
-If the rotation is 180 then the place in front is at an offset of -1 in the x-direction and 0 in the y-direction.  
-If the rotation is 270 then the place in front is at an offset of 0 in the x-direction and -1 in the y-direction.
+* If the rotation is 0 then the place in front is at an offset of 1 in the x-direction and 0 in the y-direction.  
+* If the rotation is 90 then the place in front is at an offset of 1 in the y-direction and 0 in the x-direction.  
+* If the rotation is 180 then the place in front is at an offset of -1 in the x-direction and 0 in the y-direction.  
+* If the rotation is 270 then the place in front is at an offset of 0 in the x-direction and -1 in the y-direction.
 
 ### Here is some code to get you started:
 
