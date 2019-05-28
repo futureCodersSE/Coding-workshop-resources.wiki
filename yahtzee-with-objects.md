@@ -6,9 +6,9 @@ Re-write the game using object-oriented Javascript (classes and prototype functi
 
 ## Dice Objects
 
-Can be selected
-Can roll gets a random number between 1 and 6
-Can getDiceValue - returns the value of the dice to the caller
+Can be selected  
+Can roll - gets a random number between 1 and 6  
+Can getDiceValue - returns the value of the dice to the caller  
 
 
 ## Player Objects
