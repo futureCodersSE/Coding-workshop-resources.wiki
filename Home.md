@@ -9,9 +9,9 @@ Select your topic from the list below.
 
 ## HTML/CSS/Javascript  
 [Introduction to HTML](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/Introduction-to-HTML-tags)  
-[Styling HTML tags](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/Styling-HTML-tags)  
 [Links to Code Club projects for practice](code-club-projects)  
-[Introduction to CSS](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/Introduction-to-CSS)    
+[Introduction to CSS](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/Introduction-to-CSS)  
+[Webpage layout with div tags and CSS](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/Using-HTML--div--tags-and-CSS-to-layout-a-page)    
 [Javascript Yahtzee game with objects](yahtzee-with-objects)  
 
 ## Java
