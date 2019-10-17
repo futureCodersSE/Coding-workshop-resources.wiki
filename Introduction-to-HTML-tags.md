@@ -59,7 +59,7 @@ Now add a list:
    <li>List item 4 (maybe a shopping site, may have a picture)</li>
    <li>List item 5 (maybe a shopping site, may have a picture)</li>
    <li>List item 6 (maybe a shopping site, may have a picture)</li>
-   <li >List item 7 (maybe a shopping site, may have a picture)</li>
+   <li>List item 7 (maybe a shopping site, may have a picture)</li>
 </ul>
 ```
 Try it out - you have added a list of items.
