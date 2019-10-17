@@ -37,20 +37,20 @@ _index.html_ is generally the name for the landing page (home page) for any webs
 
 ### Exercise 2
 
-Make a second page called withList.html.  
+Make a second page called withList.html.   
 
-Copy the code from index.html and remove the line that says “Hello there”.
+Copy the code from index.html and remove the line that says “Hello there”.  
 
-In the body, firstly, add a header
+In the body, firstly, add a header  
 ```
 		<h1>Here is a list</h1>
 ```
 
-Try it out - The text is a heading (style h1)
+Try it out - The text is a heading (style h1)  
 
 ### Exercise 3
 
-Now add a list:
+Now add a list:  
 ```
 <ul>
    <li>List item 1 (maybe a shopping site, may have a picture)</li>
@@ -64,13 +64,10 @@ Now add a list:
 ```
 Try it out - you have added a list of items.
 
-Exercise 3
-Add a footer which is a row the full width of the window, background colour is bg-primary and the text is centered.
-
-CHALLENGE
+**CHALLENGE - test your general IT skills and edit an existing page**
 Download the folder template.zip from https://s3.eu-west-2.amazonaws.com/principles-of-coding/template.zip
 
 Unzip it and rename the html file to index.html.  Then run it.
-Edit this page so that you replace the picture with your own one, write your own text and change the logo in the header.
+Edit this page so that you replace the picture with one of your own, write your own text and change the logo in the header.
 
 
