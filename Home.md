@@ -7,8 +7,11 @@ Select your topic from the list below.
 ## Greenfoot
 [Greenfoot tutorial pages](greenfoot)  
 
-## HTML/CSS/Javascript
-[Links to Code Club projects](code-club-projects)  
+## HTML/CSS/Javascript  
+[Introduction to HTML](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/Introduction-to-HTML-tags)
+[Styling HTML tags](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/Styling-HTML-tags)
+[Links to Code Club projects for practice](code-club-projects)
+[Introduction to CSS](https://github.com/futureCodersSE/Coding-workshop-resources/wiki/Introduction-to-CSS)  
 [Javascript Yahtzee game with objects](yahtzee-with-objects)
 
 ## Java
