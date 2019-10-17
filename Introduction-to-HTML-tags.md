@@ -1,5 +1,7 @@
 This is a good introductory tutorial covering some well-used HTML tags (paragraphs, headings, tables, text formatting, lists, hyperlinks, colours, styles, iframes and fonts.
 
+## Do this first
+
 [HTML Tutorial for Beginners](https://websitesetup.org/html-tutorial-beginners/)
 
 ### When you have completed it, have a go at making a STATIC website:
@@ -68,6 +70,6 @@ Try it out - you have added a list of items.
 Download the folder template.zip from https://s3.eu-west-2.amazonaws.com/principles-of-coding/template.zip
 
 Unzip it and rename the html file to index.html.  Then run it.
-Edit this page so that you replace the picture with one of your own, write your own text and change the logo in the header.
+Edit this page so that you replace the picture with one of your own, write your own text and change the logo in the header (search on the internet for a suitable image and logo, download to the folder that contains your web page.  You might need to edit the size of the image)
 
 
